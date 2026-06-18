@@ -1,0 +1,30 @@
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 20px;
+    background: #f8fafc;
+    color: #0f172a;
+    line-height: 1.6;
+}
+header {
+    text-align: center;
+    padding-bottom: 20px;
+    border-bottom: 3px solid #006633;
+}
+h1 { color: #006633; }
+section {
+    background: white;
+    padding: 20px;
+    margin: 20px 0;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+}
+footer {
+    text-align: center;
+    margin-top: 40px;
+    padding-top: 20px;
+    border-top: 1px solid #e2e8f0;
+    font-size: 14px;
+    color: #64748b;
+}
